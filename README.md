@@ -7,7 +7,7 @@ This is a React app built with Next.js to talk a lil' about me, and for me to ad
 <image src='./public/imgs/siteSample.png'>
 
 ### Visit 📍
-<a href="https://www.jlwhite.dev" target="_blank">jlwhite.dev</a>
+<a href="https://www.theemadam.dev" target="_blank">theemadam.dev</a>
 
 ### Tech Used ⚙️
 - 💬 Languages
