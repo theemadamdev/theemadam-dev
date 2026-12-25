@@ -10,7 +10,7 @@ function MyNavbar() {
     return (
         <Navbar expand="lg" sticky='top' className={styles.myNavbar}>
             <Container>
-                <Navbar.Brand href="/" className={styles.navBrand}>J.L.W</Navbar.Brand>
+                <Navbar.Brand href="/" className={styles.navBrand}>J.L.</Navbar.Brand>
                 <Navbar.Toggle aria-controls="basic-navbar-nav" />
                 <Navbar.Collapse id="basic-navbar-nav" className={styles.navLinksContainer}>
                     <Nav>

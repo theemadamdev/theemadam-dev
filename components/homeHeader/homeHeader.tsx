@@ -14,7 +14,7 @@ function HomeHeader() {
                 priority
             />
             <div className={styles.textContainer}>
-                <span className={styles.headerName}>Jeslyn Le&oacute;n White</span>
+                <span className={styles.headerName}>Jeslyn Le&oacute;n</span>
                 <TypeAnimation
                     sequence={[
                         'developer', // Types

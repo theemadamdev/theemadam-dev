@@ -1,14 +1,11 @@
-'use client'
-
-import MyFooter from '@/components/myFooter/MyFooter'
+import SiteFooter from '@/components/siteFooter/SiteFooter'
 import '@/styles/global.scss'
 import { Lora, Open_Sans } from 'next/font/google'
 import localFont from 'next/font/local'
 import 'bootstrap/dist/css/bootstrap.min.css'
-import { useEffect } from 'react'
 import "animate.css/animate.min.css"
-import { usePathname } from 'next/navigation'
-import MyLinks from '@/components/myLinks/MyLinks'
+
+export { metadata } from './metadata'
 
 // Font files can be colocated inside of `app`
 const titleFont = localFont({
@@ -32,13 +29,6 @@ export default function RootLayout({
 }: {
     children: React.ReactNode
 }) {
-    const pathname = usePathname();
-    const isHomePage = pathname === '/';
-
-    useEffect(() => {
-        import('bootstrap/dist/js/bootstrap.bundle.min.js');
-    }, []);
-
     return (
         <html lang="en" className={`${titleFont.variable} ${subHeadingFont.variable} ${bodyFont.variable}`}>
             <head>
@@ -48,7 +38,7 @@ export default function RootLayout({
             </head>
             <body>
                 {children}
-                {isHomePage ? <MyLinks /> : <MyFooter />}
+                <SiteFooter />
             </body>
         </html>
     )
